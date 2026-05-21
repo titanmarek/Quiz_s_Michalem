@@ -1,25 +1,29 @@
 .box {
-    width: 25%;
+    width: 650px;
     height: auto;
-    background-color: azure;
+    background-color: rgb(215, 250, 250);
     box-sizing: border-box;
-    border: 3px solid black;
+    border: 5px solid rgba(0, 255, 242, 0.171);
     margin: 0 auto;
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 1px;
+    
 }
 .text {
   padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana;
+  font-size: 15px;
 }
 .button{
     background-color: teal;
-    border-radius: 25px;
-    width: 150px;
-    height: 50px;
+    border-radius: 45px;
+    width: 250px;
+    height: 120px;
     margin: 20px;
     box-sizing: border-box;
     justify-content: center;
@@ -27,18 +31,58 @@
     display: flex;
     align-items: center;
     color: white;
+    font-size: 20px;
 }
 h1{
   text-align: center;
 }
 .center-img {
-  width: 200px;
-  margin: 20px auto;
   display: block;
+  width: 40%;
+  margin: 20px auto;
   border: 2px solid black;
 }
 .button:hover{
   transform: scale(1.1);
   background-color: rgb(12, 223, 223);
   color: rgb(7, 136, 71);
+}
+body{
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: flex;
+  background-color: aquamarine;
+}
+.box2{
+  background-color: turquoise;
+  padding: 50px;
+  height: 950px;
+  width: 1300px;
+  display: flex;
+  box-sizing: border-box;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  justify-content: center;
+  border: 15px solid rgba(0, 255, 221, 0.274);
+}
+.box3{
+  background-color: rgb(123, 219, 210);
+  padding: 20px;
+  height: 850px;
+  width: 1000px;
+  display: flex;
+  box-sizing: border-box;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  border: 15px solid rgba(18, 216, 230, 0.308);
+}
+
+.result-box{
+    width: 60%;
+    margin: 40px auto;
+    padding: 20px;
+    border: 3px solid black;
+    border-radius: 15px;
+    text-align: center;
 }

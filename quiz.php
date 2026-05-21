@@ -1,80 +1,69 @@
 <!DOCTYPE html>
 <head>
-    <title>Sovy</title>
+    <title>trivia</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-
-<?php
-$body = 0;
-if (isset($_GET["otazka1"]) && $_GET["otazka1"] == "Ano") {
-    $body++;
-}
-if (isset($_GET["otazka2"]) && $_GET["otazka2"] == "Ne") {
-    $body++;
-}
-if (isset($_GET["otazka3"]) && $_GET["otazka3"] == "Ano") {
-    $body++;
-}
-
-if (isset($_GET["otazka1"]) || isset($_GET["otazka2"]) || isset($_GET["otazka3"])) {
-    if ($body == 0){
-        echo "<h1> Odpověděl jsi na všechno špatně. Tady máš obrázek.</h1>";
-        echo "<img src='angry_owl.jpg' class='center-img'  style='border:2px solid black'>";
-        echo "<style>body { background-color: red; }</style>";
-
-    }
-    else if ($body == 1){
-         echo "<h1> Odpověděl jsi na 1 ze 3 otázek dobře. Tady máš obrázek.</h1>";
-         echo "<img src='owl1.jpg' class='center-img'  style='border:2px solid black'>";
-         echo "<style>body { background-color: orange; }</style>";
-    }
-    else if ($body == 2){
-         echo "<h1> Odpověděl jsi na 2 ze 3 otázek dobře. Tady máš obrázek.</h1>";
-         echo "<img src='owl2.jpg' class='center-img'  style='border:2px solid black'>";
-         echo "<style>body { background-color: yellow; }</style>";
-    }
-    else if ($body == 3){
-         echo "<h1> Odpověděl jsi na 3 ze 3 otázek dobře. Tady máš obrázek.</h1>";
-         echo "<img src='happy_owl.jpg' class='center-img'  style='border:2px solid black'>";
-         echo "<style>body { background-color: green; }</style>";
-    }
-}
-else{
-     echo "<h1>Sovy</h1>";
-     }
-
-
-
-
-?>
-
-
-<form>
-    <div class="box">
-        <div class="text">
-            <label>Mají sovy velký, silný zobák?</label>
-            <select name="otazka1">
-                <option>Ano</option>
-                <option>Ne</option>
-            </select>
-            <br>
-            <label>Mají sovy špatně vyvinutý sluch?</label>
-            <select name="otazka2">
-                <option>Ano</option>
-                <option>Ne</option>
-            </select>
-            <br>
-            <label>Mají sovy na nohách vždy 4 prsty?</label>
-            <select name="otazka3">
-                <option>Ano</option>
-                <option>Ne</option>
-            </select>
-            <br>
+<form action="result.php">
+    <div class="box2">
+        <div class="box3">
+            <div class="box">
+                <div class="text">
+                    <label>Kdo napsal Romeo a Julie?</label>
+                        <input type="text" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Jaký je nejmenší stát na světě podle rozlohy?</label>
+                        <input type="text" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Kolik stěn má čtverec?</label>
+                        <input type="number" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Kdo namaloval Mona Lisu?</label>
+                        <input type="text" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Jaký kov má chemickou značku Au?</label>
+                        <input type="text" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Jak se jmenuje největší planeta sluneční soustavy?</label>
+                        <input type="text" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Kdo vynalezl žárovku?</label>
+                        <input type="text" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Jak se nazývá naše galaxie?</label>
+                        <input type="text" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Kolik kontinentů existuje na Zemi?</label>
+                        <input type="number" name="user_answers[]">
+                    <br>
+                    <br>
+                    <br>
+                    <label>Kolik kostí se nachází ve zdravém lidském těle?</label>
+                        <input type="number" name="user_answers[]">
+                    <br>
+                    <br>
+                    <hr>
+                </div>
+                <button class='button'><strong>Odeslat</strong></button>
+            </div>
         </div>
-        <button class='button'><strong>Odeslat</strong></button>
-
     </div>
 </form>
 </body>
